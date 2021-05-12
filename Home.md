@@ -6,7 +6,7 @@ source for the light switch (by default not selected)<br>
 Soldered "SJ1" - 5v signal from the controller<br>
 Soldered "SJ2" - signal from nRF52840 (P0.17)<br>
 <br>
-temperature sensor: LM35CZNOPB (P0.15)<br>
+temperature sensor: LM35CZNOPB (P0.15 - no implemented in Soft)<br>
 <br>
 external antenna:<br>
 2.4GHZ (50ohm internal resistance)<br>
