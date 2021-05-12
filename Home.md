@@ -16,6 +16,6 @@ external antenna:<br>
 <a href="https://www.fotosik.pl/zdjecie/d578191964af04d6" target="_blank"><img src="https://images92.fotosik.pl/501/d578191964af04d6med.png" border="0" alt="" /></a><br>
 <br>
 <br>
-<img src="https://image.easyeda.com/histories/2c0b765cd3d949bd804cead2bbcbc6f7.png" border="0" alt="" />
+<a href="https://oshwlab.com/woojak666/tsdz2-wireles-board_copy" target="_blank"><img src="https://image.easyeda.com/histories/2c0b765cd3d949bd804cead2bbcbc6f7.png" border="0" alt="" /></a>
 
 To Be Continiued
