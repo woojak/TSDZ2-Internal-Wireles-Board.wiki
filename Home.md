@@ -4,7 +4,7 @@ Design inspired by the
 <span class="colour" style="color: rgb(34, 34, 34);"> </span>**[TSDZ2 Wireless Project](https://opensourceebike.github.io/)**
  <span class="colour" style="color: rgb(34, 34, 34);">by </span>**[Casainho](https://endless-sphere.com/forums/memberlist.php?mode=viewprofile&u=18879).**
 
-
+<br><br>
 jumpers "SJ1" "SJ2", you can select the signal <br>
 source for the light switch (by default not selected)
 
@@ -19,11 +19,15 @@ external antenna:<br>
  2.4GHZ (50ohm internal resistance)<br>
 <br>
 <br>
+[Download Section](https://github.com/woojak/TSDZ2-Internal-Wireles-Board/tree/main/Gerber%20Files)
+<br>
+<br>
+
 <a href="https://oshwlab.com/woojak666/tsdz2-wireles-board_copy" target="_blank"><img src="https://image.easyeda.com/histories/2c0b765cd3d949bd804cead2bbcbc6f7.png" border="0" alt="" /></a>
 <br>
 <br>
 <img src="https://raw.githubusercontent.com/woojak/TSDZ2-Internal-Wireles-Board/main/Front.png" border="0" alt="" /><br>
-<br>
+
 <img src="https://raw.githubusercontent.com/woojak/TSDZ2-Internal-Wireles-Board/main/Back.png" border="0" alt="" /><br>
 <br>
 <br>
