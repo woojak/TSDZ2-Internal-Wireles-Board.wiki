@@ -19,10 +19,12 @@ external antenna:<br>
  2.4GHZ (50ohm internal resistance)<br>
 <br>
 <br>
+<a href="https://oshwlab.com/woojak666/tsdz2-wireles-board_copy" target="_blank"><img src="https://image.easyeda.com/histories/2c0b765cd3d949bd804cead2bbcbc6f7.png" border="0" alt="" /></a>
 <br>
-<a href="https://www.fotosik.pl/zdjecie/7f113ee466bc0085" target="_blank"><img src="https://images91.fotosik.pl/501/7f113ee466bc0085med.png" border="0" alt="" /></a><br>
 <br>
-<a href="https://www.fotosik.pl/zdjecie/d578191964af04d6" target="_blank"><img src="https://images92.fotosik.pl/501/d578191964af04d6med.png" border="0" alt="" /></a><br>
+<img src="https://raw.githubusercontent.com/woojak/TSDZ2-Internal-Wireles-Board/main/Front.png" border="0" alt="" /><br>
+<br>
+<img src="https://raw.githubusercontent.com/woojak/TSDZ2-Internal-Wireles-Board/main/Back.png" border="0" alt="" /><br>
 <br>
 <br>
 <br>
@@ -42,10 +44,21 @@ nRF Adaptive Board:<br>
 Minimalist PCB board to assemble <span class="colour" style="color: rgb(34, 34, 34);"> </span>**[DIY EBike wireless controller](https://opensourceebike.github.io/ebike_wireless_controller.html).**<br>
 <br>
 <br>
+<br>
+<br>
+<img src="https://raw.githubusercontent.com/woojak/TSDZ2-Internal-Wireles-Board/main/Front%20nRF.png" border="0" alt="" />
+
+<img src="https://raw.githubusercontent.com/woojak/TSDZ2-Internal-Wireles-Board/main/nRF%20Back.png" border="0" alt="" />
+
+<img src="https://raw.githubusercontent.com/woojak/TSDZ2-Internal-Wireles-Board/main/nRF%203D%20front.png" border="0" alt="" />
+
+<img src="https://raw.githubusercontent.com/woojak/TSDZ2-Internal-Wireles-Board/main/nRF%203D%20back.png" border="0" alt="" />
+<br>
+<br>
 The PCB board has not been assembled by me yet.
 I am currently waiting for delivery.
 
-<a href="https://oshwlab.com/woojak666/tsdz2-wireles-board_copy" target="_blank"><img src="https://image.easyeda.com/histories/2c0b765cd3d949bd804cead2bbcbc6f7.png" border="0" alt="" /></a>
+
 
 To Be Continiued
 
